@@ -1,0 +1,14 @@
+# identifying information: never share
+private/
+
+# local environment and IDE
+venv/
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+
+.venv/
+
+# Swimmer video frames and personal images (not for the repository)
+WhatsApp Image *
+outputs/figures/may38_*

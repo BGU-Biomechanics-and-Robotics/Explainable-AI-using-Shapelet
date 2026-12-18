@@ -1,0 +1,21 @@
+# Python 3.9.13
+# Versions used to produce the published results. Shapelet training depends on the
+# TensorFlow/Keras version; other versions give different shapelets from the same seeds.
+tensorflow==2.17.0
+keras==3.5.0
+tslearn==0.6.3
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.2
+scikit-learn==1.5.1
+xgboost==2.1.3
+numba==0.60.0
+llvmlite==0.43.0
+h5py==3.11.0
+ml_dtypes==0.4.0
+protobuf==4.25.4
+matplotlib==3.9.2
+pillow==10.2.0
+openpyxl==3.1.5
+ipykernel==6.29.5
+nbformat==5.10.4
